@@ -4,6 +4,6 @@ Projekti jagasime väiksemateks osadeks ning seejärel hakkasime üheskoos nuput
 
 ## Tööjaotus
 0. Github repo - Tomi
-1. Avaleht - ###Taavi, Renno, Tomi
+1. Avaleht - **Taavi**, Renno, Tomi
 2. Isiklikud portfoolio lehed - Taavi, Tomi, Renno
 3. Github dokumentatsioon - Tomi, Renno
