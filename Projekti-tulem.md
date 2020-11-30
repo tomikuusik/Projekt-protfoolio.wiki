@@ -1,0 +1,1 @@
+Projekti tulemis saab sirvida kolme erineva isiku väga erinevat portfooliolehte. Nii kujunduslikult kui ka struktuuriliselt erinäolised lehed on pandud kokku üheks tervikuks, kust saame meie kui ka teised inspiratsiooni omapärastest lähenemistest ja võimalustest, kuidas enda portfooliot esitada, mida tuua välja värvilisemalt ja mis võiks portfooliolugejat eriti huvitada.
