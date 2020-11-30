@@ -1,6 +1,6 @@
 Projekti idee tekkis Tomi kunagisest mõttest luua endale portfoolioleht. Suuremasse mastaapi asetades leidsimegi, et meie projekt võiks olla koostada igaühele individuaalne veebileht ning siduda need kokku ühe sissejuhatava avalehega. Selliselt on tulem nii oskusi arendav kui ka praktiline.
 
-Projekti jagasime väiksemateks osadeks ning seejärel hakkasime üheskoos nuputama eesmärkidele lahendusi ning tulemit ongi juba näha.
+Projekti jagasime väiksemateks osadeks ning seejärel hakkasime üheskoos nuputama lahendusi ning tulemit saate juba näha.
 
 ## Tööjaotus
 0. Github repo - Tomi
