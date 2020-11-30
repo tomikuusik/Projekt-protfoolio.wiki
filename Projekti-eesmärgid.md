@@ -1,4 +1,4 @@
-Enne kui hakkasime koodi kirjutama, panime kirja ka eesmärgid, mida soovime antud projekti raames saavutada
+Enne kui hakkasime koodi kirjutama, panime kirja ka eesmärgid, mida soovime antud projekti raames saavutada.
 
 ### Eesmärgid
 1. Saada kursuse punktid
